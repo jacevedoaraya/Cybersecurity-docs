@@ -1,0 +1,221 @@
+username,category,site_name,status,url,extra,media,reason
+correo_objetivo@gmail.com,News,Nytimes,Error,,,,NYT blocked the initial hit (403)
+correo_objetivo@gmail.com,News,Aljazeera,Not Registered,https://aljazeera.com,,,
+correo_objetivo@gmail.com,News,Flipboard,Registered,https://flipboard.com,,,
+correo_objetivo@gmail.com,News,Cnn,Not Registered,https://cnn.com,,,
+correo_objetivo@gmail.com,News,Foxnews,Error,,,,HTTP Error: 410
+correo_objetivo@gmail.com,News,Indiatimes,Not Registered,https://timesofindia.com,,,
+correo_objetivo@gmail.com,News,Globaltimes,Not Registered,https://globaltimes.cn,,,
+correo_objetivo@gmail.com,News,Bbc,Not Registered,https://bbc.com,,,
+correo_objetivo@gmail.com,Other,Ama,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Other,Moz,Not Registered,https://moz.com,,,
+correo_objetivo@gmail.com,Other,Eventbrite,Error,,,,CSRF token not found
+correo_objetivo@gmail.com,Other,Numsify,Not Registered,https://numsify.com,,,
+correo_objetivo@gmail.com,Other,Dragongroot,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Other,Firefox,Not Registered,https://firefox.com,,,
+correo_objetivo@gmail.com,Other,Dropbox,Registered,https://www.dropbox.com,exists_as_recovery_email: False; has_passkey: False,,
+correo_objetivo@gmail.com,Other,Anydo,Registered,https://any.do,,,
+correo_objetivo@gmail.com,Other,Dollarfix,Not Registered,https://dollarfix.com,,,
+correo_objetivo@gmail.com,Other,Secondline,Not Registered,https://autobizline.com,,,
+correo_objetivo@gmail.com,Other,Start.me,Not Registered,https://start.me,,,
+correo_objetivo@gmail.com,Other,Deviantart,Not Registered,https://www.deviantart.com,,,
+correo_objetivo@gmail.com,Other,Screener,Not Registered,https://www.screener.in,,,
+correo_objetivo@gmail.com,Other,Office365,Not Registered,https://office365.com,,,
+correo_objetivo@gmail.com,Hosting,Bunny,Not Registered,https://dash.bunny.net/,,,
+correo_objetivo@gmail.com,Hosting,Neocities,Not Registered,https://neocities.org,,,
+correo_objetivo@gmail.com,Gaming,Crazygames,Not Registered,https://crazygames.com,,,
+correo_objetivo@gmail.com,Gaming,Medal,Not Registered,https://medal.tv/login,,,
+correo_objetivo@gmail.com,Gaming,Chess.com,Not Registered,https://chess.com,,,
+correo_objetivo@gmail.com,Gaming,Addictinggames,Not Registered,https://addictinggames.com,,,
+correo_objetivo@gmail.com,Gaming,Stackb,Error,https://stackb.net,,,Could not find login form tokens
+correo_objetivo@gmail.com,Travel,Skyscanner,Registered,https://www.skyscanner.net/,,,
+correo_objetivo@gmail.com,Travel,Komoot,Not Registered,https://www.komoot.com,,,
+correo_objetivo@gmail.com,Travel,Polarsteps,Not Registered,https://polarsteps.com,,,
+correo_objetivo@gmail.com,Travel,Emirates,Error,,,,ReadTimeout: 
+correo_objetivo@gmail.com,Sports,Aiscore,Not Registered,https://www.aiscore.com/,,,
+correo_objetivo@gmail.com,Sports,Playtomic,Error,,,,Caught by Cloudflare/WAF (403)
+correo_objetivo@gmail.com,Sports,Uniscore,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Sports,Marca,Not Registered,https://marca.com,,,
+correo_objetivo@gmail.com,Sports,Besoccer,Not Registered,https://www.besoccer.com/,,,
+correo_objetivo@gmail.com,Sports,Nba,Not Registered,https://www.nba.com,,,
+correo_objetivo@gmail.com,Sports,Espn,Registered,https://espn.com,,,
+correo_objetivo@gmail.com,Dev,Atlassian,Error,https://id.atlassian.com,,,Unexpected response status: 400
+correo_objetivo@gmail.com,Dev,Hackerone,Not Registered,https://hackerone.com,,,
+correo_objetivo@gmail.com,Dev,Luarocks,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dev,Medium,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dev,Huggingface,Not Registered,https://huggingface.co,,,
+correo_objetivo@gmail.com,Dev,Wordpress,Registered,https://wordpress.com,,,
+correo_objetivo@gmail.com,Dev,Hackerrank,Not Registered,https://www.hackerrank.com,,,
+correo_objetivo@gmail.com,Dev,Envato,Not Registered,https://elements.envato.com,,,
+correo_objetivo@gmail.com,Dev,Codecademy,Registered,https://codecademy.com,,,
+correo_objetivo@gmail.com,Dev,Rubygems,Not Registered,https://rubygems.org,,,
+correo_objetivo@gmail.com,Dev,Hackerearth,Not Registered,https://www.hackerearth.com,,,
+correo_objetivo@gmail.com,Dev,Wondershare,Not Registered,https://wondershare.com,,,
+correo_objetivo@gmail.com,Dev,Devrant,Not Registered,https://devrant.com,,,
+correo_objetivo@gmail.com,Dev,Wix,Not Registered,https://wix.com,,,
+correo_objetivo@gmail.com,Dev,Codepen,Not Registered,https://codepen.io,,,
+correo_objetivo@gmail.com,Dev,Codewars,Error,,,,Unexpected response pattern
+correo_objetivo@gmail.com,Dev,Github,Error,,,,"GitHub's signup form is behind a bot challenge, and the address is not on any public profile"
+correo_objetivo@gmail.com,Dev,Hackthebox,Not Registered,https://hackthebox.com,,,
+correo_objetivo@gmail.com,Dev,Qiita,Not Registered,https://qiita.com,,,
+correo_objetivo@gmail.com,Dev,Xda,Not Registered,https://xda-developers.com,,,
+correo_objetivo@gmail.com,Dev,Howtogeek,Not Registered,https://www.howtogeek.com,,,
+correo_objetivo@gmail.com,Entertainment,Stremio,Not Registered,https://stremio.com,,,
+correo_objetivo@gmail.com,Entertainment,Nebula.tv,Not Registered,https://nebula.tv,,,
+correo_objetivo@gmail.com,Entertainment,Netflix,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Entertainment,Anilist,Not Registered,https://anilist.co,,,
+correo_objetivo@gmail.com,Entertainment,Sunnxt,Not Registered,https://www.sunnxt.com,,,
+correo_objetivo@gmail.com,Entertainment,Appletv,Not Registered,https://tv.apple.com,,,
+correo_objetivo@gmail.com,Entertainment,Hoichoi,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Entertainment,Justwatch,Not Registered,https://justwatch.com,,,
+correo_objetivo@gmail.com,Entertainment,Myanimelist,Not Registered,https://myanimelist.net,,,
+correo_objetivo@gmail.com,Entertainment,Weverse,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Entertainment,Letterboxd,Not Registered,https://letterboxd.com,,,
+correo_objetivo@gmail.com,Entertainment,Dreame,Not Registered,https://www.dreame.com,,,
+correo_objetivo@gmail.com,Entertainment,Girlslife,Not Registered,https://girlslife.com/register/,,,
+correo_objetivo@gmail.com,Adult,Xvideos,Not Registered,https://xvideos.com,,,
+correo_objetivo@gmail.com,Adult,Fantasia,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Adult,Fapfolder,Error,,,,Unexpected: Registration is closed right now
+correo_objetivo@gmail.com,Adult,Youporn,Not Registered,https://youporn.com,,,
+correo_objetivo@gmail.com,Adult,Lovescape,Not Registered,https://lovescape.com,,,
+correo_objetivo@gmail.com,Adult,Xnxx,Not Registered,https://xnxx.com,,,
+correo_objetivo@gmail.com,Adult,Babestation,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Adult,Flirtbate,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Adult,Superporn,Not Registered,https://superporn.com,,,
+correo_objetivo@gmail.com,Adult,Faproulette,Not Registered,https://faproulette.co,,,
+correo_objetivo@gmail.com,Adult,Letsporn,Not Registered,https://letsporn.com,,,
+correo_objetivo@gmail.com,Adult,Made.porn,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Adult,Pornhub,Not Registered,https://pornhub.com,,,
+correo_objetivo@gmail.com,Adult,Redtube,Not Registered,https://redtube.com,,,
+correo_objetivo@gmail.com,Adult,Tube8,Not Registered,https://tube8.com,,,
+correo_objetivo@gmail.com,Adult,Thegay,Not Registered,https://thegay.com,,,
+correo_objetivo@gmail.com,Women_health,Womanlog,Registered,https://womanlog.com,,,
+correo_objetivo@gmail.com,Women_health,Iyoni,Not Registered,https://play.google.com/store/apps/details?id=pl.lifebite.iyoni,,,
+correo_objetivo@gmail.com,Women_health,Glow,Not Registered,https://glowing.com,,,
+correo_objetivo@gmail.com,Women_health,Meetyou,Not Registered,https://www.meetyouintl.com,,,
+correo_objetivo@gmail.com,Women_health,Premom,Not Registered,https://premom.com,,,
+correo_objetivo@gmail.com,Women_health,Myperiodtracker,Not Registered,https://period-tracker.com,,,
+correo_objetivo@gmail.com,Women_health,Femometer,Not Registered,https://www.femometer.com,,,
+correo_objetivo@gmail.com,Fitness,Finch,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Fitness,Fitnessblender,Not Registered,https://www.fitnessblender.com,,,
+correo_objetivo@gmail.com,Fitness,Myfitnesspal,Registered,https://www.myfitnesspal.com,,,
+correo_objetivo@gmail.com,Fitness,Sweat,Error,https://sweat.com,,,"Unexpected response status: 403, report it via GitHub issues"
+correo_objetivo@gmail.com,Fitness,Evolveyou,Error,https://evolveyou.app,,,"Unexpected response status: 401, report it via GitHub issues"
+correo_objetivo@gmail.com,Jobs,Cvmarket.lt,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Freelancer,Not Registered,https://freelancer.com,,,
+correo_objetivo@gmail.com,Jobs,Pulser,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Cv.ee,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Visidarbi,Not Registered,https://www.visidarbi.lv,,,
+correo_objetivo@gmail.com,Jobs,Otsintood,Error,https://www.otsintood.ee,,,Unexpected validation response: 403
+correo_objetivo@gmail.com,Jobs,Cvmarket.lv,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Cv.lv,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Dirbam,Error,https://www.dirbam.lt,,,Unexpected validation response: 403
+correo_objetivo@gmail.com,Jobs,Jobs.cz,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Cvonline.lt,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Hercul,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Cvkeskus,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Jobs,Kandideeri,Error,https://www.kandideeri.ee,,,Unexpected signup page response: 403
+correo_objetivo@gmail.com,Music,Jiosaavn,Not Registered,https://www.jiosaavn.com,,,
+correo_objetivo@gmail.com,Music,Spotify,Registered,https://spotify.com,,,
+correo_objetivo@gmail.com,Music,Gaana,Not Registered,https://gaana.com,,,
+correo_objetivo@gmail.com,Music,Deezer,Not Registered,https://www.deezer.com,,,
+correo_objetivo@gmail.com,Music,Mixcloud,Not Registered,https://mixcloud.com,,,
+correo_objetivo@gmail.com,Crm,Zoho,Not Registered,https://zoho.com,,,
+correo_objetivo@gmail.com,Crm,Axonaut,Not Registered,https://axonaut.com,,,
+correo_objetivo@gmail.com,Crm,Hubspot,Not Registered,https://hubspot.com,,,
+correo_objetivo@gmail.com,Crm,Insightly,Not Registered,https://insightly.com,,,
+correo_objetivo@gmail.com,Shopping,Vivino,Not Registered,https://vivino.com,,,
+correo_objetivo@gmail.com,Shopping,Alza.hu,Error,https://www.alza.hu,,,"Failed to access the https://www.alza.hu, HTTP 403"
+correo_objetivo@gmail.com,Shopping,Walmart,Not Registered,https://walmart.com,,,
+correo_objetivo@gmail.com,Shopping,Trocvelo,Not Registered,https://www.troc-velo.com,,,
+correo_objetivo@gmail.com,Shopping,Tindie,Not Registered,https://www.tindie.com/,,,
+correo_objetivo@gmail.com,Shopping,Amazon,Not Registered,https://www.amazon.com,,,
+correo_objetivo@gmail.com,Shopping,Rappi,Registered,https://www.rappi.com,,,Use flag '--allow-loud' to see the target's masked phone number
+correo_objetivo@gmail.com,Shopping,Fixderma,Error,https://www.fixderma.com,,,"Unexpected response status: 401, report it via GitHub issues"
+correo_objetivo@gmail.com,Shopping,Flipkart,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Shopping,Alza.at,Error,https://www.alza.at,,,"Failed to access the https://www.alza.at, HTTP 403"
+correo_objetivo@gmail.com,Shopping,Alza.sk,Error,https://www.alza.sk,,,"Failed to access the https://www.alza.sk, HTTP 403"
+correo_objetivo@gmail.com,Shopping,Alza.de,Error,https://www.alza.de,,,"Failed to access the https://www.alza.de, HTTP 403"
+correo_objetivo@gmail.com,Shopping,Tatacliq,Not Registered,https://tatadigital.com,,,
+correo_objetivo@gmail.com,Shopping,Naturabuy,Not Registered,https://naturabuy.fr,,,
+correo_objetivo@gmail.com,Shopping,Etsy,Error,https://www.etsy.com,,,Caught by WAF (403)
+correo_objetivo@gmail.com,Shopping,Alza.cz,Error,https://www.alza.cz,,,"Failed to access the https://www.alza.cz, HTTP 403"
+correo_objetivo@gmail.com,Shopping,Nykaaman,Error,,,,Caught by WAF (403)
+correo_objetivo@gmail.com,Shopping,Hautesauce,Not Registered,https://www.buyhautesauce.com,,,
+correo_objetivo@gmail.com,Community,Quora,Registered,https://www.quora.com,email_confirmed: True,,
+correo_objetivo@gmail.com,Community,Ravelry,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Community,Disqus,Registered,https://disqus.com,,,
+correo_objetivo@gmail.com,Community,Stackoverflow,Not Registered,https://stackoverflow.com,,,
+correo_objetivo@gmail.com,Community,Nextdoor,Not Registered,https://nextdoor.com,,,
+correo_objetivo@gmail.com,Dating,Okcupid,Not Registered,https://okcupid.com,,,
+correo_objetivo@gmail.com,Dating,Ekontakti,Not Registered,https://e-kontakti.fi/luo-tili,,,
+correo_objetivo@gmail.com,Dating,Meetnfly,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Svenvaher,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Locanto,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Happypancake,Not Registered,https://www.happypancake.se/signup,,,
+correo_objetivo@gmail.com,Dating,Flirtic,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Secretbenefits,Error,https://www.secretbenefits.com,,,Missing or invalid fieldErrors in submission response
+correo_objetivo@gmail.com,Dating,Tutvused,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Date24,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Dating,Lespark,Not Registered,https://www.lespark.cn,,,
+correo_objetivo@gmail.com,Dating,Skout,Not Registered,https://www.skout.com,,,
+correo_objetivo@gmail.com,Learning,Hanzii,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Babbel,Not Registered,https://play.google.com/store/apps/details?id=com.babbel.mobile.android.en,,,
+correo_objetivo@gmail.com,Learning,Hellochinese,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Bunpo,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Cambly,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Bnrlanguages,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Talkpal,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Aslbloom,Not Registered,https://www.aslbloom.com,,,
+correo_objetivo@gmail.com,Learning,Speak,Not Registered,https://app.speak.com,,,
+correo_objetivo@gmail.com,Learning,Duolingo,Not Registered,https://duolingo.com,,,
+correo_objetivo@gmail.com,Learning,Classdojo,Not Registered,https://www.classdojo.com,,,
+correo_objetivo@gmail.com,Learning,Lingq,Error,https://www.lingq.com,,,Unexpected response status: 403
+correo_objetivo@gmail.com,Learning,Memrise,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Cakeapp,Not Registered,https://play.google.com/store/apps/details?id=me.mycake,,,
+correo_objetivo@gmail.com,Learning,Jetpunk,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Asafeer,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Quizlet,Not Registered,https://quizlet.com,,,
+correo_objetivo@gmail.com,Learning,Linga,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Talkme,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Duocards,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Coursera,Registered,https://coursera.org,,,
+correo_objetivo@gmail.com,Learning,Vedantu,Not Registered,https://www.vedantu.com,,,
+correo_objetivo@gmail.com,Learning,Programminghub,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Heyjapan,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Mondly,Not Registered,https://app.mondly.com,,,
+correo_objetivo@gmail.com,Learning,Allen,Not Registered,https://allen.in,,,
+correo_objetivo@gmail.com,Learning,Alison,Error,,,,Unable to extract CSRF token from Alison
+correo_objetivo@gmail.com,Learning,Speakly,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Learning,Annaabi,Not Registered,https://annaabi.ee,,,
+correo_objetivo@gmail.com,Creator,Patreon,Not Registered,https://patreon.com,,,
+correo_objetivo@gmail.com,Creator,Flickr,Not Registered,https://flickr.com,,,
+correo_objetivo@gmail.com,Creator,Kick,Not Registered,https://kick.com/,,,
+correo_objetivo@gmail.com,Creator,Leanpub,Error,https://leanpub.com,,,Unexpected Leanpub registration response: 200
+correo_objetivo@gmail.com,Creator,Payhip,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Creator,Adobe,Not Registered,https://adobe.com,,,
+correo_objetivo@gmail.com,Creator,Vimeo,Error,,,,"Unexpected response, report it via GitHub issues"
+correo_objetivo@gmail.com,Creator,Buymeacoffee,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Creator,Figma,Not Registered,https://www.figma.com/,,,
+correo_objetivo@gmail.com,Creator,Gumroad,Not Registered,https://gumroad.com,,,
+correo_objetivo@gmail.com,Creator,Canva,Not Registered,https://www.canva.com/,,,
+correo_objetivo@gmail.com,Creator,Threadless,Error,https://www.threadless.com,,,Unexpected Threadless response: HTTP 403
+correo_objetivo@gmail.com,Creator,Wisio,Error,https://www.wisio.com,,,ConnectError: [errno -2] name or service not known
+correo_objetivo@gmail.com,Social,Meeff,Not Registered,https://play.google.com/store/apps/details?id=com.noyesrun.meeff.kr,,,
+correo_objetivo@gmail.com,Social,Whering,Not Registered,https://play.google.com/store/apps/details?id=com.whering.app,,,
+correo_objetivo@gmail.com,Social,Facebook,Not Registered,https://facebook.com,,,
+correo_objetivo@gmail.com,Social,Slowly,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Social,X (twitter),Not Registered,https://x.com,,,
+correo_objetivo@gmail.com,Social,Couplejoy,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Social,Locket,Not Registered,https://locketcamera.com,,,
+correo_objetivo@gmail.com,Social,Mastodon,Error,https://mastodon.social,,,"Unexpected error, report it via GitHub issues"
+correo_objetivo@gmail.com,Social,Pinterest,Not Registered,https://pinterest.com,,,
+correo_objetivo@gmail.com,Social,Gravatar,Not Registered,https://gravatar.com,,,
+correo_objetivo@gmail.com,Social,Classmates,Not Registered,https://www.classmates.com,,,
+correo_objetivo@gmail.com,Social,Lovenudge,Not Registered,https://lovenudgeapp.com,,,
+correo_objetivo@gmail.com,Social,Plurk,Not Registered,https://www.plurk.com,,,
+correo_objetivo@gmail.com,Social,Weawow,Skipped,,,,Notifies the target by forgot password email or similar
+correo_objetivo@gmail.com,Social,Instagram,Registered,https://instagram.com,,,
+correo_objetivo@gmail.com,Social,Mewe,Not Registered,https://mewe.com,,,
+correo_objetivo@gmail.com,Social,Tumblr,Not Registered,https://tumblr.com,,,
+correo_objetivo@gmail.com,Social,Superlive,Skipped,,,,Notifies the target by forgot password email or similar

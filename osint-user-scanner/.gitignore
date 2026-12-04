@@ -1,0 +1,14 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Reportes con posibles datos personales
+reports/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
