@@ -277,4 +277,4 @@ Escribe aquí con tus palabras, en 4 a 6 líneas. Algunas preguntas que te puede
 
 ---
 
-👤 **Autor:** <!-- Tu nombre --> · [GitHub](https://github.com/<tu_usuario>)
+👤 **Autor:** jacevedoaraya · [GitHub](https://github.com/jacevedoaraya)

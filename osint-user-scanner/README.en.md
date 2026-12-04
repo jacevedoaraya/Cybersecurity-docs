@@ -277,4 +277,4 @@ Write here in your own words, 4–6 lines. Some guiding questions:
 
 ---
 
-👤 **Author:** <!-- Your name --> · [GitHub](https://github.com/jacevedoaraya)
+👤 **Author:** jacevedoaraya · [GitHub](https://github.com/jacevedoaraya)
