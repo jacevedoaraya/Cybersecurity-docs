@@ -1,5 +1,7 @@
 # 🔍 Lab OSINT: User Scanner en Kali Linux
 
+🌐 **[English version](README.en.md)**
+
 Laboratorio práctico de **OSINT (Open Source Intelligence)** usando la herramienta [user-scanner](https://github.com/kaifcodec/user-scanner) para medir la huella digital de un nombre de usuario y un correo electrónico en miles de plataformas.
 
 > ⚠️ **Aviso ético:** este laboratorio se hizo únicamente sobre **mis propias cuentas**, con fines educativos y de seguridad defensiva. Toda la información personal (usuario, correo, nombre, ID y foto de perfil) fue **ofuscada** en capturas y reportes. En el texto se usan los nombres genéricos `usuario_objetivo` y `correo_objetivo@gmail.com`.
